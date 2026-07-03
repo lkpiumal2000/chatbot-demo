@@ -1,0 +1,89 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning"
+      ],
+      "responses": [
+        "Hello! Welcome to ATI Gampaha Course Assistant. How can I help you?"
+      ]
+    },
+
+    {
+      "tag": "course_list",
+      "patterns": [
+        "What courses are available?",
+        "Available courses",
+        "Show me courses",
+        "What can I study?"
+      ],
+      "responses": [
+        "ATI Gampaha offers:\n1. English and Computer Basics for School Leavers\n2. AI Applications in Office Operations"
+      ]
+    },
+
+    {
+      "tag": "english_course",
+      "patterns": [
+        "Tell me about English course",
+        "English course",
+        "Computer basics course"
+      ],
+      "responses": [
+        "English and Computer Basics for School Leavers is a 126-hour course conducted over 16 weeks."
+      ]
+    },
+
+    {
+      "tag": "ai_course",
+      "patterns": [
+        "Tell me about AI course",
+        "AI course",
+        "Artificial Intelligence course"
+      ],
+      "responses": [
+        "AI Applications in Office Operations is a 30-hour course conducted over 5 weeks."
+      ]
+    },
+
+    {
+      "tag": "duration",
+      "patterns": [
+        "How long is the course?",
+        "Course duration",
+        "How many weeks?"
+      ],
+      "responses": [
+        "English Course: 126 hours (16 weeks). AI Course: 30 hours (5 weeks)."
+      ]
+    },
+
+    {
+      "tag": "apply",
+      "patterns": [
+        "How do I apply?",
+        "Registration",
+        "Apply now"
+      ],
+      "responses": [
+        "You can apply through ATI Gampaha by contacting the institute or through the official course page."
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you"
+      ],
+      "responses": [
+        "Thank you for visiting ATI Gampaha. Have a great day."
+      ]
+    }
+  ]
+}
